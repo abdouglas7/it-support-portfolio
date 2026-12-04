@@ -330,58 +330,176 @@ A successful IT support investigation does not require guessing at a solution. I
 **Project 01 completed:** Initial investigation and documentation.
 
 
+
 ---
 
-## 13. Phase 2: Help Desk Ticketing and Customer Communication
+# Phase 2: Help Desk Ticketing and Customer Communication
 
-### Scenario
+## 1. Project Overview
 
-This phase extends the Windows 11 performance investigation into a simulated internal IT service desk workflow. **ABC Solutions is a fictional organization used for this practice exercise.** The scenario assumes an employee reports that their company computer is running slowly, and an IT support technician manages the incident through a service management platform.
+This phase demonstrates how an IT support technician manages a reported issue through a service desk platform, from ticket creation to customer communication and workflow completion.
 
-- **Service desk:** ABC Solutions IT Service Desk (simulated)
+- **Role:** IT Support Technician
+- **Organization:** ABC Solutions (fictional practice environment)
+- **Service Desk:** ABC Solutions IT Service Desk
 - **Platform:** Jira Service Management
 - **Ticket:** ABCSD-1 — Slow computer performance
-- **Role:** IT Support Technician
-- **Issue category:** Computer performance / incident management
+- **Scenario:** An employee reports that their company computer is running slowly, even when no demanding applications are open.
 
-### Workflow Practiced
+## 2. Help Desk Ticket
 
-1. Created an incident ticket describing the employee's slow-computer report.
-2. Assigned the ticket to the technician account.
-3. Changed the ticket status to **In Progress**.
-4. Added internal notes to document the reported symptoms and the checks described in the Phase 1 investigation.
-5. Practiced documenting a resolution scenario and communicating an update to the customer.
-6. Practiced moving the ticket through the service desk workflow to **Done**.
+**Ticket ABCSD-1 — Slow computer performance**
 
-### Simulated Resolution Scenario
+**Employee report:**
 
-For workflow practice, the ticket used an illustrative resolution: review background processes, close nonessential applications, review unnecessary startup applications, restart the computer, and verify whether responsiveness improves.
+> My computer is running slowly, even with no heavy applications open.
 
-**Important limitation:** These corrective actions were used as a simulated ticket-resolution scenario. They were not performed on an employee's computer as part of this Jira exercise, and no real customer device repair or performance improvement is claimed. The Windows 11 measurements documented in Phase 1 came from the separate personal-device investigation described above. The simulated Jira ticket demonstrates ticket creation, assignment, internal documentation, customer communication, and status management.
+**Objective:**
 
-### Evidence
+Manage the reported performance issue using a service desk workflow, document the investigation, communicate with the employee, and record the ticket outcome.
 
-The Phase 2 Jira screenshots are stored with the project evidence:
+## 3. Environment and Tools
 
-| Screenshot | Evidence |
+| Category | Details |
 |---|---|
-| [IMG_1774.jpeg](screenshots/IMG_1774.jpeg) | Phase 2 ticket evidence |
-| [IMG_1775.jpeg](screenshots/IMG_1775.jpeg) | Phase 2 ticket evidence |
-| [IMG_1776.jpeg](screenshots/IMG_1776.jpeg) | Phase 2 ticket evidence |
-| [IMG_1777.jpeg](screenshots/IMG_1777.jpeg) | Ticket workflow / status evidence |
-| [IMG_1778.jpeg](IMG_1778.jpeg) | Customer communication evidence |
+| Service management platform | Jira Service Management |
+| Service desk | ABC Solutions IT Service Desk |
+| Ticket key | ABCSD-1 |
+| Ticket type / subject | Slow computer performance |
+| Technician role | IT Support Technician |
+| Environment | Simulated internal IT support scenario |
 
-### Skills Practiced
+**Environment clarification:** ABC Solutions, the employee interaction, and the Jira incident are part of a fictional practice scenario. The Phase 1 Windows 11 investigation was performed separately on a personal laptop. The Jira exercise practices the service desk workflow; it does not represent a real employee support engagement.
 
-- Creating and managing an incident ticket.
+## 4. Help Desk Procedure
+
+Each step documents the service desk action, the evidence captured, what the action demonstrates, and why it matters in an IT support environment.
+
+### Step 1: Create and Review the Incident Ticket
+
+**Tool:** Jira Service Management → ABC Solutions IT Service Desk
+
+**Procedure:**
+
+1. Created an incident ticket for the reported slow computer performance.
+2. Entered a concise summary describing the issue.
+3. Recorded the employee's reported symptoms.
+4. Located the ticket in the service desk queue.
+
+**Screenshot — Incident Ticket / Queue**
+
+![Screenshot 1: Jira incident ticket and queue](screenshots/IMG_1774.jpeg)
+
+**Finding:**
+
+The reported issue was captured as ticket **ABCSD-1**, providing a trackable record for the support request.
+
+**Purpose:**
+
+Create a central record of the issue so it can be assigned, investigated, updated, and tracked through the service desk workflow.
+
+### Step 2: Assign the Ticket and Document the Investigation
+
+**Tool:** Jira Service Management → ABCSD-1
+
+**Procedure:**
+
+1. Assigned the ticket to the technician account.
+2. Changed the ticket status to **In Progress**.
+3. Added internal notes to document the reported symptoms and the investigation context.
+4. Recorded that CPU, memory, and disk had been checked during the separate Phase 1 exercise.
+5. Added a note that the issue remained under investigation before practicing the simulated resolution.
+
+**Screenshots — Ticket Notes and Investigation Documentation**
+
+![Screenshot 2: Jira ticket investigation notes](screenshots/IMG_1775.jpeg)
+
+![Screenshot 3: Jira ticket investigation documentation](screenshots/IMG_1776.jpeg)
+
+**Finding:**
+
+The ticket contains internal documentation describing the reported performance concern and the investigation context. Internal notes are intended for the support team; they are distinct from messages sent to the customer.
+
+**Purpose:**
+
+Maintain a clear activity history so another technician can understand what has been reported, what has been reviewed, and what work remains.
+
+### Step 3: Practice the Ticket Status Workflow
+
+**Tool:** Jira Service Management → ABCSD-1
+
+**Procedure:**
+
+1. Reviewed the available ticket workflow actions.
+2. Practiced moving the ticket from its active investigation state to **Done**.
+3. Used the transition screen to complete the workflow action.
+
+**Screenshot — Ticket Status Changed to Done**
+
+![Screenshot 4: Jira ticket status changed to Done](screenshots/IMG_1777.jpeg)
+
+**Finding:**
+
+The exercise demonstrates how a technician updates a ticket's workflow status after documenting an outcome.
+
+**Purpose:**
+
+Show familiarity with ticket lifecycle management and the importance of keeping ticket status aligned with the documented outcome.
+
+### Step 4: Communicate the Outcome to the Customer
+
+**Tool:** Jira Service Management → Customer reply
+
+**Procedure:**
+
+1. Prepared a customer-facing update in plain language.
+2. Explained the illustrative troubleshooting actions used in the practice scenario.
+3. Communicated the simulated outcome to the employee.
+
+**Screenshot — Customer-Facing Update**
+
+![Screenshot 5: Customer update in Jira](IMG_1778.jpeg)
+
+**Example customer communication:**
+
+> Your computer was running slowly due to unnecessary background programs. In this practice scenario, the technician closes nonessential programs, reviews startup applications, restarts the computer, and checks whether responsiveness improves. The simulated outcome is improved performance.
+
+**Finding:**
+
+The customer-facing message communicates the issue and the illustrative resolution in language that is easier for a nontechnical user to understand.
+
+**Purpose:**
+
+Practice clear, professional customer communication and distinguish a public reply from internal ticket notes.
+
+## 5. Simulated Resolution and Scope
+
+For this workflow exercise, the illustrative resolution scenario involved reviewing background processes, closing nonessential applications, reviewing unnecessary startup applications, restarting the computer, and checking performance afterward.
+
+**Important limitation:** These corrective actions were not performed on an employee's computer during this Jira exercise. The improved-performance outcome is simulated for workflow practice and is not a verified repair. The actual Windows resource observations and findings belong to the separate Phase 1 investigation documented above. No real customer device repair or employee interaction is claimed.
+
+## 6. Skills Practiced
+
+Through this exercise, I practiced:
+
+- Creating and managing an incident ticket in Jira Service Management.
+- Recording a clear issue summary and employee-reported symptoms.
 - Assigning ticket ownership.
-- Updating ticket status through a service management workflow.
+- Updating a ticket's workflow status.
+- Writing internal notes for technician-facing documentation.
 - Distinguishing internal notes from customer-facing replies.
-- Writing concise, customer-friendly status updates.
-- Recording investigation details and documenting a simulated outcome.
-- Maintaining accurate boundaries between observed facts and practice scenarios.
+- Communicating a technical outcome in plain language.
+- Recording a simulated resolution while distinguishing it from verified real-world work.
+- Organizing screenshots as evidence of a service desk workflow.
 
-### Phase 2 Outcome
+## 7. What I Learned
 
-The simulated service desk workflow was practiced from ticket creation through customer communication and status completion. Together, Phase 1 and Phase 2 demonstrate two related but distinct skills: conducting and documenting a Windows performance investigation, then managing a support incident through a ticketing platform.
+This phase reinforced that IT support involves more than identifying a technical issue. A technician must also create a useful ticket, maintain an accurate activity history, communicate clearly with the customer, and keep the ticket status consistent with the work performed.
 
+I also practiced the difference between internal documentation, which supports the IT team, and a customer reply, which explains the situation and outcome to the person who reported the issue.
+
+## 8. Conclusion
+
+Phase 2 demonstrates a simulated internal IT help desk workflow using Jira Service Management. The exercise extends the technical investigation from Phase 1 by showing how a reported issue can be documented, assigned, updated, and communicated through a service desk platform.
+
+**Project 01 — Phase 2 completed:** Jira ticketing workflow, internal documentation, customer communication, and simulated status completion.
