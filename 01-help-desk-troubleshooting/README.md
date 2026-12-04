@@ -1,38 +1,33 @@
-Project 01: Help Desk Troubleshooting — Windows 11 Performance Investigation
+# Project 01: Help Desk Troubleshooting — Windows 11 Performance Investigation
 
-1. Project Overview
+## 1. Project Overview
 
 This project demonstrates a foundational IT support troubleshooting workflow using a simulated help desk ticket.
 
 The objective was to investigate a reported computer performance issue, examine Windows system resources, collect relevant information, document findings, and determine appropriate next steps.
 
-Role: IT Support Technician
-Company: ABC Solutions (simulated environment)
-Ticket Number: #001
-Operating System: Windows 11
-Tools Used: Windows Task Manager and Windows Settings
+- **Role:** IT Support Technician
+- **Company:** ABC Solutions (simulated environment)
+- **Ticket Number:** #001
+- **Operating System:** Windows 11
+- **Tools Used:** Windows Task Manager and Windows Settings
 
-2. Help Desk Ticket
+## 2. Help Desk Ticket
 
-Ticket #001 — Computer Running Slowly
+**Ticket #001 — Computer Running Slowly**
 
-Employee report:
+**Employee report:**
 
-Good morning, my computer has been really slow today. It takes forever to open applications and sometimes everything freezes. Can someone help?
+> Good morning, my computer has been really slow today. It takes forever to open applications and sometimes everything freezes. Can someone help?
 
-Initial Assessment
+**Reported symptoms:**
+- Slow application launch times.
+- General computer sluggishness.
+- Occasional system freezing.
 
-The employee reported:
+The symptoms could have several possible causes, including high memory utilization, excessive background processes, limited storage, or other system-related issues. The purpose of the investigation was to collect evidence before recommending changes.
 
-* Slow application launch times.
-* General computer sluggishness.
-* Occasional system freezing.
-
-The symptoms could have several possible causes, including high memory utilization, excessive background processes, limited storage, or other system-related issues.
-
-The purpose of the investigation was to collect evidence before recommending changes.
-
-3. Investigation Objectives
+## 3. Investigation Objectives
 
 The investigation focused on:
 
@@ -44,149 +39,237 @@ The investigation focused on:
 6. Checking available storage space.
 7. Documenting findings and determining recommended next steps.
 
-4. Environment and Tools
+## 4. Environment and Tools
 
-Category	Details
-Operating System	Windows 11
-Investigation Tool	Task Manager
-Additional Tool	Windows Settings
-Resource Metrics	CPU, Memory, Disk, Network
-Storage Review	System → Storage
-Environment	Personal Windows laptop used for a simulated support exercise
+| Category | Details |
+|---|---|
+| Operating System | Windows 11 |
+| Investigation Tool | Task Manager |
+| Additional Tool | Windows Settings |
+| Resource Metrics | CPU, Memory, Disk, Network |
+| Storage Review | Settings → System → Storage |
+| Environment | Personal Windows laptop used for a simulated support exercise |
 
-Environment clarification: ABC Solutions and employee Ticket #001 are fictional. The Windows laptop was used as the practice environment; these findings are not represented as verified measurements from an actual ABC Solutions employee’s computer.
+**Environment clarification:** ABC Solutions and employee Ticket #001 are fictional. My personal Windows laptop was used as the practice environment. These findings are not represented as verified measurements from an actual ABC Solutions employee's computer.
 
-5. Troubleshooting Procedure
+## 5. Troubleshooting Procedure
 
-Step 1: Review Overall System Performance
+Each step below follows the same format: the tool used, the procedure performed, a screenshot of the actual interface, the observations recorded, the finding, and the purpose of the check.
 
-Tool: Task Manager → Processes
+### Step 1: Review Overall System Performance
 
-Opened Task Manager using Ctrl + Shift + Esc and reviewed the overall utilization of system resources.
+**Tool:** Task Manager → Processes
 
-Initial observations:
+**Procedure:**
 
-* CPU utilization fluctuated around 9–10%, with later readings around 10–20%.
-* Memory utilization initially appeared around 85–92%.
-* Disk activity was approximately 0%.
-* Network activity was approximately 0%.
+1. Open Task Manager by pressing `Ctrl + Shift + Esc`.
+2. Select the **Processes** tab.
+3. Review the overall utilization of CPU, Memory, Disk, and Network.
+4. Record the resource utilization displayed during the initial assessment.
 
-Purpose: Establish a baseline of system resource utilization.
+**Screenshot — Initial Task Manager Assessment**
 
-Step 2: Identify Processes Using the Most Memory
+![Screenshot 1: Initial Task Manager resource utilization](screenshots/IMG_1767.jpeg)
 
-Tool: Task Manager → Processes
+**Initial observations:**
+- CPU utilization was approximately 9–10% during the initial reading, with later readings around 10–20%.
+- Memory utilization initially appeared around 85–92%.
+- Disk activity was approximately 0%.
+- Network activity was approximately 0%.
 
-Sorted running processes by memory usage to identify applications consuming the most RAM.
+**Finding:**
 
-Highest reported memory consumers:
+Memory utilization appeared relatively high compared with the other resource readings and warranted further investigation. CPU utilization was moderate, while disk and network activity were low at the time of observation.
 
-Process	Memory Usage
-Microsoft Edge	1,537 MB
-Phone Link	106.6 MB
-Microsoft Defender Antimalware Service	98 MB
+**Purpose:**
 
-Finding: Microsoft Edge was the largest memory consumer among the processes identified during this review.
+Establish a baseline of system resource utilization and identify which areas may require closer examination.
 
-Purpose: Identify applications that may contribute to high memory utilization.
+### Step 2: Identify Processes Using the Most Memory
 
-Step 3: Examine Installed Memory
+**Tool:** Task Manager → Processes
 
-Tool: Task Manager → Performance → Memory
+**Procedure:**
 
-Reviewed the system’s installed RAM and current memory usage.
+1. Remain on the **Processes** tab in Task Manager.
+2. Locate the **Memory** column.
+3. Select the Memory column heading to sort processes by memory usage.
+4. Review the applications and processes consuming the most RAM.
+5. Record the highest memory consumers observed.
 
-Observations:
+**Screenshot — Processes Sorted by Memory Usage**
 
-* Installed RAM: 8 GB.
-* Reported memory in use: approximately 7.8 GB.
+![Screenshot 2: Processes sorted by memory usage](screenshots/IMG_1768.jpeg)
 
-This suggested limited available memory at the time of the observation.
+**Highest reported memory consumers:**
 
-Finding: Memory utilization warranted further investigation because the system appeared to have limited available RAM.
+| Process | Memory Usage |
+|---|---:|
+| Microsoft Edge | 1,537 MB |
+| Phone Link | 106.6 MB |
+| Microsoft Defender Antimalware Service | 98 MB |
 
-Note: The initial Processes reading showed approximately 85–92% utilization, while the later Performance review reported approximately 7.8 GB in use. These were observations taken at different points and should not be treated as an identical measurement.
+**Finding:**
 
-Step 4: Review Disk Activity
+Microsoft Edge was the largest memory consumer among the processes identified during this review. Its memory usage was substantially higher than the other listed processes.
 
-Tool: Task Manager → Performance → Disk 0 (C:)
+This observation identifies an area for further review; it does not, by itself, prove that the application is malfunctioning or is the root cause of the reported symptoms.
 
-Reviewed disk activity and active time.
+**Purpose:**
 
-Observations:
+Identify applications consuming significant system memory and determine which processes may be contributing to overall memory utilization.
 
-* Active time fluctuated between approximately 0% and 1%.
+### Step 3: Examine Installed Memory
 
-Finding: Disk activity was low during the observation.
+**Tool:** Task Manager → Performance → Memory
 
-This did not establish that the disk was healthy or rule out storage-related performance problems. It only described activity at the time of the review.
+**Procedure:**
 
-Step 5: Review Startup Applications
+1. In Task Manager, select the **Performance** tab.
+2. Select **Memory** from the performance options.
+3. Review the installed memory and the amount currently in use.
+4. Record the installed RAM and the reported memory usage.
 
-Tool: Task Manager → Startup apps
+**Screenshot — Task Manager Performance: Memory**
 
-Reviewed applications configured to launch when Windows starts.
+![Screenshot 3: Task Manager memory performance](screenshots/IMG_1769.jpeg)
 
-Observations:
+**Observations:**
+- Installed RAM: 8 GB.
+- Reported memory in use: approximately 7.8 GB.
 
-* Approximately 15 startup applications were listed.
-* 7 applications were enabled.
-* 8 applications were disabled.
-* OneDrive displayed a High startup impact.
-* Other entries displayed impact levels such as Not measured, None, or Medium.
+**Finding:**
 
-Finding: OneDrive was identified as having a High startup impact.
+The system had approximately 7.8 GB of its 8 GB of installed RAM in use during this observation. This suggested very limited available memory at that moment.
 
-No startup applications were disabled or uninstalled during the investigation.
+High memory utilization can contribute to sluggish application performance, especially when multiple applications are running simultaneously.
 
-Purpose: Identify applications that may affect startup performance and determine whether further review is necessary.
+**Purpose:**
 
-Step 6: Review Available Storage
+Determine whether the computer has limited available RAM and whether memory pressure may be contributing to the performance symptoms.
 
-Tool: Windows Settings → System → Storage
+**Measurement note:** The initial Processes reading showed approximately 85–92% memory utilization, while the later Performance review reported approximately 7.8 GB in use. These readings were taken at different points during the investigation and should not be treated as an identical measurement.
 
-Reviewed the storage overview.
+### Step 4: Review Disk Activity
 
-Observations:
+**Tool:** Task Manager → Performance → Disk 0 (C:)
 
-* Used storage: 45.9 GB.
-* Available storage: 11.3 GB.
+**Procedure:**
 
-Finding: Available storage was relatively limited compared with the reported used storage.
+1. In Task Manager, remain on the **Performance** tab.
+2. Select **Disk 0 (C:)**.
+3. Review the disk performance information.
+4. Locate the active-time reading and record the activity observed.
 
-Further investigation would be needed to identify which files or applications account for the storage usage before recommending cleanup.
+**Screenshot — Task Manager Performance: Disk**
 
-No files or applications were deleted during this exercise.
+![Screenshot 4: Task Manager disk performance](screenshots/IMG_1770.jpeg)
 
-6. Consolidated Investigation Findings
+**Observations:**
+- Disk active time fluctuated between approximately 0% and 1% during the observation.
 
-Area Investigated	Observation	Assessment
-CPU	Approximately 9–20%	No unusually high CPU usage observed during the checks
-Memory	8 GB installed; approximately 7.8 GB reported in use	Potential memory pressure
-Processes	Edge used approximately 1,537 MB	Largest identified memory consumer
-Disk Activity	Approximately 0–1% active time	Low activity during observation
-Startup Apps	7 enabled; OneDrive had High impact	Further review may be useful
-Storage	45.9 GB used; 11.3 GB free	Limited available storage warrants review
+**Finding:**
 
-7. Analysis
+Disk activity was low at the time of the review. This describes the activity observed during that check; it does not establish that the drive is healthy or rule out storage-related performance problems.
+
+**Purpose:**
+
+Check whether disk activity appears unusually high during the investigation and gather another data point when evaluating possible causes of slow performance.
+
+### Step 5: Review Startup Applications
+
+**Tool:** Task Manager → Startup apps
+
+**Procedure:**
+
+1. Open or return to Task Manager.
+2. Select **Startup apps**.
+3. Review the applications listed.
+4. Identify which applications are enabled and which are disabled.
+5. Review the displayed startup-impact ratings.
+6. Record any applications marked with a High startup impact.
+
+**Screenshot — Startup Applications**
+
+![Screenshot 5: Windows startup applications](screenshots/IMG_1771.jpeg)
+
+**Observations:**
+- Approximately 15 startup applications were listed.
+- 7 applications were enabled.
+- 8 applications were disabled.
+- OneDrive displayed a **High** startup impact.
+- Other entries displayed impact levels such as Not measured, None, or Medium.
+
+**Finding:**
+
+OneDrive was identified as having a High startup impact. Startup applications can affect startup time and may continue using system resources after sign-in.
+
+No startup applications were disabled or uninstalled during this investigation. Application usage and business requirements would need to be understood before making changes.
+
+**Purpose:**
+
+Identify applications configured to launch automatically and determine whether any startup behavior warrants additional review.
+
+### Step 6: Review Available Storage Space
+
+**Tool:** Windows Settings → System → Storage
+
+**Procedure:**
+
+1. Open Windows **Settings**.
+2. Select **System**.
+3. Select **Storage**.
+4. Review the storage overview.
+5. Record the amount of storage used and the amount available.
+
+**Screenshot — Windows Storage Overview**
+
+![Screenshot 6: Windows storage overview](screenshots/IMG_1772.jpeg)
+
+**Observations:**
+- Used storage: 45.9 GB.
+- Available storage: 11.3 GB.
+
+**Finding:**
+
+The device had approximately 11.3 GB of available storage compared with 45.9 GB of used storage. Available storage was worth reviewing as part of the overall investigation.
+
+The storage overview alone does not establish that limited storage caused the reported symptoms. No files or applications were deleted during this exercise.
+
+**Purpose:**
+
+Check available storage capacity and identify whether storage usage may require further investigation before recommending cleanup or other changes.
+
+## 6. Consolidated Investigation Findings
+
+| Area Investigated | Observation | Assessment |
+|---|---|---|
+| CPU | Approximately 9–20% | No unusually high CPU usage observed during the checks |
+| Memory | 8 GB installed; approximately 7.8 GB reported in use | Potential memory pressure |
+| Processes | Edge used approximately 1,537 MB | Largest identified memory consumer |
+| Disk Activity | Approximately 0–1% active time | Low activity during observation |
+| Startup Apps | 7 enabled; OneDrive had High impact | Further review may be useful |
+| Storage | 45.9 GB used; 11.3 GB free | Available storage warrants review |
+
+*Resource measurements were collected at different points during the investigation. Utilization can change over time.*
+
+## 7. Analysis
 
 The investigation identified two areas that warrant additional attention:
 
-1. Memory utilization
+**1. Memory utilization**
 
-The system had 8 GB of installed RAM, with approximately 7.8 GB reported in use during the Performance review.
+The system had 8 GB of installed RAM, with approximately 7.8 GB reported in use during the Performance review. Microsoft Edge was the largest memory consumer among the processes identified.
 
-High memory utilization can contribute to sluggish application performance, particularly when multiple applications are running simultaneously.
+High memory utilization can contribute to sluggish application performance, particularly when multiple applications are running simultaneously. Additional testing would be needed to determine whether memory pressure was responsible for the reported symptoms.
 
-2. Available storage
+**2. Available storage**
 
-The storage review showed approximately 11.3 GB of available space.
-
-Limited available storage can affect system maintenance, updates, and application operations. However, the investigation did not establish that storage limitations caused the reported symptoms.
+The storage review showed approximately 11.3 GB of available space. Limited available storage can affect system maintenance, updates, and application operations. However, the investigation did not establish that storage limitations caused the reported symptoms.
 
 Other observations, including low disk activity during the review and moderate CPU utilization, did not independently identify a root cause.
 
-8. Recommended Next Steps
+## 8. Recommended Next Steps
 
 The following actions are recommended before determining a final diagnosis:
 
@@ -201,54 +284,42 @@ The following actions are recommended before determining a final diagnosis:
 
 Any changes should be approved and documented before implementation.
 
-9. Ticket Status and Outcome
+## 9. Ticket Status and Outcome
 
-Status: Open — Pending Further Investigation
+**Status: OPEN — Pending Further Investigation**
 
-The initial troubleshooting investigation was completed.
+The initial troubleshooting investigation was completed. However:
 
-However:
+- A confirmed root cause was not established.
+- No corrective changes were implemented.
+- The reported performance issue was not verified as resolved.
+- Additional investigation is required before recommending a permanent solution.
 
-* A confirmed root cause was not established.
-* No corrective changes were implemented.
-* The reported performance issue was not verified as resolved.
-* Additional investigation is required before recommending a permanent solution.
-
-Outcome: Initial system performance assessment completed. Findings documented, potential areas of concern identified, and additional troubleshooting steps recommended.
+**Outcome:** Initial system performance assessment completed. Findings documented, potential areas of concern identified, and additional troubleshooting steps recommended.
 
 The ticket should remain open until the underlying issue is diagnosed and an appropriate resolution is verified.
 
-10. What I Learned
+## 10. What I Learned
 
 Through this exercise, I practiced:
 
-* Navigating Windows Task Manager.
-* Understanding CPU, memory, disk, and network utilization.
-* Identifying processes consuming system memory.
-* Reviewing installed RAM and memory usage.
-* Examining startup applications.
-* Checking available storage through Windows Settings.
-* Collecting and documenting technical evidence.
-* Distinguishing between an observation, a potential cause, and a confirmed diagnosis.
-* Recognizing when further troubleshooting or escalation is necessary.
+- Navigating Windows Task Manager.
+- Understanding CPU, memory, disk, and network utilization.
+- Identifying processes consuming system memory.
+- Reviewing installed RAM and memory usage.
+- Examining startup applications.
+- Checking available storage through Windows Settings.
+- Collecting and documenting technical evidence.
+- Distinguishing between an observation, a potential cause, and a confirmed diagnosis.
+- Recognizing when further troubleshooting or escalation is necessary.
 
 Most importantly, I learned that effective IT support involves following a systematic troubleshooting process rather than immediately assuming what is wrong or making changes without evidence.
 
-11. Evidence and Screenshots
+## 11. Evidence and Screenshots
 
-The following screenshots document the investigation steps.
+All six screenshots are embedded in the corresponding troubleshooting steps above. The original image files are also stored in the `screenshots/` directory within this project.
 
-Evidence	Description
-01	Initial Task Manager resource utilization
-02	Processes sorted by memory usage
-03	Performance — Memory
-04	Performance — Disk
-05	Startup applications
-06	Windows Storage overview
-
-Screenshots are stored in the screenshots/ directory within this project.
-
-12. Conclusion
+## 12. Conclusion
 
 This project demonstrates a foundational help desk troubleshooting workflow using Windows 11.
 
@@ -256,4 +327,4 @@ Although the investigation did not produce a confirmed resolution, it establishe
 
 A successful IT support investigation does not require guessing at a solution. It requires gathering accurate information, analyzing the evidence, documenting findings, and knowing when to continue troubleshooting or escalate an issue.
 
-Project 01 completed: Initial investigation and documentation.
+**Project 01 completed:** Initial investigation and documentation.
