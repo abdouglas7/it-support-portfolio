@@ -328,3 +328,60 @@ Although the investigation did not produce a confirmed resolution, it establishe
 A successful IT support investigation does not require guessing at a solution. It requires gathering accurate information, analyzing the evidence, documenting findings, and knowing when to continue troubleshooting or escalate an issue.
 
 **Project 01 completed:** Initial investigation and documentation.
+
+
+---
+
+## 13. Phase 2: Help Desk Ticketing and Customer Communication
+
+### Scenario
+
+This phase extends the Windows 11 performance investigation into a simulated internal IT service desk workflow. **ABC Solutions is a fictional organization used for this practice exercise.** The scenario assumes an employee reports that their company computer is running slowly, and an IT support technician manages the incident through a service management platform.
+
+- **Service desk:** ABC Solutions IT Service Desk (simulated)
+- **Platform:** Jira Service Management
+- **Ticket:** ABCSD-1 — Slow computer performance
+- **Role:** IT Support Technician
+- **Issue category:** Computer performance / incident management
+
+### Workflow Practiced
+
+1. Created an incident ticket describing the employee's slow-computer report.
+2. Assigned the ticket to the technician account.
+3. Changed the ticket status to **In Progress**.
+4. Added internal notes to document the reported symptoms and the checks described in the Phase 1 investigation.
+5. Practiced documenting a resolution scenario and communicating an update to the customer.
+6. Practiced moving the ticket through the service desk workflow to **Done**.
+
+### Simulated Resolution Scenario
+
+For workflow practice, the ticket used an illustrative resolution: review background processes, close nonessential applications, review unnecessary startup applications, restart the computer, and verify whether responsiveness improves.
+
+**Important limitation:** These corrective actions were used as a simulated ticket-resolution scenario. They were not performed on an employee's computer as part of this Jira exercise, and no real customer device repair or performance improvement is claimed. The Windows 11 measurements documented in Phase 1 came from the separate personal-device investigation described above. The simulated Jira ticket demonstrates ticket creation, assignment, internal documentation, customer communication, and status management.
+
+### Evidence
+
+The Phase 2 Jira screenshots are stored with the project evidence:
+
+| Screenshot | Evidence |
+|---|---|
+| [IMG_1774.jpeg](screenshots/IMG_1774.jpeg) | Phase 2 ticket evidence |
+| [IMG_1775.jpeg](screenshots/IMG_1775.jpeg) | Phase 2 ticket evidence |
+| [IMG_1776.jpeg](screenshots/IMG_1776.jpeg) | Phase 2 ticket evidence |
+| [IMG_1777.jpeg](screenshots/IMG_1777.jpeg) | Ticket workflow / status evidence |
+| [IMG_1778.jpeg](IMG_1778.jpeg) | Customer communication evidence |
+
+### Skills Practiced
+
+- Creating and managing an incident ticket.
+- Assigning ticket ownership.
+- Updating ticket status through a service management workflow.
+- Distinguishing internal notes from customer-facing replies.
+- Writing concise, customer-friendly status updates.
+- Recording investigation details and documenting a simulated outcome.
+- Maintaining accurate boundaries between observed facts and practice scenarios.
+
+### Phase 2 Outcome
+
+The simulated service desk workflow was practiced from ticket creation through customer communication and status completion. Together, Phase 1 and Phase 2 demonstrate two related but distinct skills: conducting and documenting a Windows performance investigation, then managing a support incident through a ticketing platform.
+
