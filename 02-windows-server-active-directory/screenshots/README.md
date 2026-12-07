@@ -1,6 +1,6 @@
 # Lab 02 — Screenshot Index
 
-This folder contains visual evidence captured during the Windows Server and Active Directory lab. Screenshots are referenced in the main [Lab 02 README](../README.md) under the phase and procedure where each task was completed.
+This folder contains visual evidence for the Windows Server and Active Directory practice project. Screenshots are referenced in the [main Lab 02 README](../README.md).
 
 ## Phase 1 — Lab Environment Setup
 
@@ -9,16 +9,30 @@ This folder contains visual evidence captured during the Windows Server and Acti
 | `IMG_1789.jpeg` | Server Manager Dashboard | Access to the simulated Windows Server desktop and Server Manager dashboard. |
 | `IMG_1791.jpeg` | Local Server and Network Configuration | Server identity, operating system, network adapter, and displayed IPv4 configuration. |
 
-## Phase 2 — Windows Server Installation & Active Directory Configuration
+## Phase 2 — Windows Server & Active Directory Configuration
 
 | File | Screenshot | Description |
 |---|---|---|
-| `IMG_1792.jpeg` | Active Directory Domain Services Role Installed | Completion of the AD DS role installation in WinLab. |
-| `IMG_1793.jpeg` | Active Directory Prerequisite Checks | Prerequisite checks completed before domain controller promotion. |
-| `IMG_1794.jpeg` | Domain Controller Verification | The server displayed the ABC Solutions domain after simulated promotion and restart. |
-| `IMG_1795.jpeg` | Active Directory Users and Computers Access | Active Directory Users and Computers console opened from Server Manager. |
+| `IMG_1792.jpeg` | AD DS Role Installation | Completion of the Active Directory Domain Services role installation in WinLab. |
+| `IMG_1793.jpeg` | AD DS Prerequisite Checks | Prerequisite checks reviewed before domain controller promotion. |
+| `IMG_1794.jpeg` | Domain Controller Verification | Server displayed the ABC Solutions domain after simulated promotion and restart. |
+| `IMG_1795.jpeg` | Active Directory Users and Computers | Directory management console opened from Server Manager. |
 | `IMG_1796.jpeg` | Active Directory Domain Overview | The `abcsolutions.local` domain displayed in the directory management console. |
 
-**Evidence note:** WinLab is a browser-based simulator. These screenshots document simulated configuration steps and are not evidence of a production domain deployment.
+## Phase 3 — User, Group & Policy Management
 
-Additional screenshots will be added as Phases 3 and 4 are completed.
+| File | Screenshot | Description |
+|---|---|---|
+| `IMG_1799.jpeg` | Departmental Organizational Units | HR, IT, and Finance OUs created under the domain. |
+| `IMG_1800.jpeg` | Employee Accounts | Three fictional employee accounts created and placed in their corresponding OUs. |
+| `IMG_1801.jpeg` | Departmental Security Groups | Global Security Groups created and employee memberships assigned. |
+| `IMG_1802.jpeg` | Default Domain Policy Review | Password, account lockout, and security options inspected in Group Policy Management. |
+
+## Phase 4 — Client Connection, Permissions & Troubleshooting
+
+| File | Screenshot | Description |
+|---|---|---|
+| `IMG_1810.jpeg` | Active Directory Domain Verification | PowerShell `Get-ADDomain` output confirming domain and forest information. |
+| `IMG_1812.jpeg` | Departmental Group Membership Verification | PowerShell `Get-ADGroupMember` results confirming the correct HR, IT, and Finance group memberships. |
+
+**Evidence note:** WinLab is a browser-based simulator. These screenshots document simulated configuration and testing, not production administration. A separate Windows client workstation was not available for domain-join or client sign-in testing.
