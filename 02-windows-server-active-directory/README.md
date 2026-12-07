@@ -1,279 +1,270 @@
 # Project 02: Windows Server Administration & Active Directory
 
-## 1. Project Overview
+## Project Overview
 
-This project documents a hands-on Windows Server administration exercise focused on preparing a server environment and configuring Active Directory Domain Services (AD DS).
+This project documents hands-on practice with Windows Server administration and Active Directory Domain Services (AD DS) in the WinLab browser-based simulator.
 
-- **Role:** Junior IT Support Technician
-- **Organization:** ABC Solutions (fictional practice environment)
+- **Role practiced:** Junior IT Support Technician
+- **Organization:** ABC Solutions (fictional)
 - **Server OS displayed:** Windows Server 2025 Datacenter Evaluation
+- **Server name:** WIN-X4KE7BP16IO
 - **Domain:** `abcsolutions.local`
 - **NetBIOS name:** `ABCSOLUTIONS`
-- **Practice environment:** WinLab browser-based Windows Server simulator
-- **Project status:** Phases 1 and 2 completed; Phases 3 and 4 planned
+- **Practice environment:** [WinLab](https://flametossed.github.io/WinLab/)
+- **Project status:** Phases 1–3 completed; Phase 4 practical work completed with a documented simulator limitation; final documentation review in progress.
 
-**Objective:** Build foundational familiarity with Windows Server administration and Active Directory, including server configuration, domain setup, and directory management.
+**Objective:** Build foundational skills in Windows Server navigation, domain configuration, identity administration, security groups, Group Policy, network verification, and troubleshooting.
 
-## 2. Learning Objectives
+> **Environment clarification:** WinLab is a browser-based simulator, not a full production Windows Server installation or a live company network. ABC Solutions, its employees, and its domain are fictional. This portfolio documents simulated practice and does not claim production deployment or real-world enterprise administration.
 
-- Navigate Windows Server and Server Manager.
-- Review server identity and network configuration.
-- Understand server roles and features.
-- Install Active Directory Domain Services.
-- Configure a new forest and promote a server to a domain controller.
-- Verify the domain through Active Directory Users and Computers.
-- Prepare for user, group, policy, and client administration.
-
-## 3. Environment and Tools
+## Environment
 
 | Category | Details |
 |---|---|
-| Operating system | Windows Server 2025 Datacenter Evaluation |
-| Server name displayed | WIN-X4KE7BP16IO |
-| Management interface | Server Manager |
-| Directory service | Active Directory Domain Services |
+| Operating system | Windows Server 2025 Datacenter Evaluation (simulated) |
+| Server name | WIN-X4KE7BP16IO |
 | Domain | abcsolutions.local |
 | NetBIOS name | ABCSOLUTIONS |
 | Network adapter | Microsoft Hyper-V Network Adapter |
-| IPv4 address displayed | 192.168.1.145 |
+| IPv4 address | 192.168.1.145 |
 | Subnet mask | 255.255.255.0 |
-| Gateway / DNS displayed | 192.168.1.1 |
-| Practice platform | WinLab |
-
-**Environment clarification:** WinLab is a browser-based simulator, not a full production Windows Server installation or a live company network. ABC Solutions and its domain are fictional. Screenshots and findings document simulated practice and are not represented as production administration.
+| Default gateway | 192.168.1.1 |
+| Practice platform | WinLab browser simulator |
 
 ---
 
 # Phase 1: Lab Environment Setup
 
-## 1. Phase Overview
+**Objective:** Access the simulated Windows Server environment and become familiar with Server Manager, server identity, and network configuration.
 
-The first phase focused on accessing the Windows Server learning environment and becoming familiar with the server desktop, Server Manager, system identity, and network configuration.
+### Activities
+1. Opened the WinLab browser-based Windows Server simulator.
+2. Explored the simulated desktop and Server Manager dashboard.
+3. Reviewed Local Server, All Servers, and File and Storage Services.
+4. Inspected the server name, operating system, network adapter, and displayed IPv4 configuration.
 
-**Objective:** Establish and document the practice environment before making server configuration changes.
-
-## 2. Access the Server Environment and Explore Server Manager
-
-**Tool:** WinLab — Windows Server 2025 simulator
-
-**Procedure:**
-1. Opened the WinLab browser-based simulator.
-2. Accessed the simulated Windows Server desktop.
-3. Opened Server Manager.
-4. Reviewed Dashboard, Local Server, All Servers, and File and Storage Services.
-5. Identified the Manage, Tools, View, and Help menus.
-
-**Screenshot — Server Manager Dashboard**
+### Evidence
 
 ![Server Manager Dashboard](screenshots/IMG_1789.jpeg)
 
-**Finding:** The simulated Windows Server desktop and Server Manager dashboard were accessible. Server Manager provides a central interface for reviewing and administering server roles, features, and configuration.
-
-**Purpose:** Become familiar with the Windows Server management environment before installing roles or changing configuration.
-
-## 3. Review Server Identity and Network Configuration
-
-**Tool:** Server Manager → Local Server
-
-**Procedure:**
-1. Opened the Local Server view.
-2. Reviewed the operating system and computer name.
-3. Reviewed the network adapter and IPv4 configuration.
-4. Recorded the displayed IP address, subnet mask, gateway, and DNS information.
-
-**Screenshot — Local Server and Network Configuration**
-
 ![Local Server and Network Configuration](screenshots/IMG_1791.jpeg)
 
-**Recorded configuration:**
+### Outcome
 
-| Setting | Observed value |
-|---|---|
-| Computer name | WIN-X4KE7BP16IO |
-| Operating system | Windows Server 2025 Datacenter Evaluation |
-| Network adapter | Microsoft Hyper-V Network Adapter |
-| DHCP | Enabled |
-| IPv4 address | 192.168.1.145 |
-| Subnet mask | 255.255.255.0 |
-| Gateway | 192.168.1.1 |
-| DNS server | 192.168.1.1 |
+Successfully accessed the simulator, navigated Server Manager, and documented the server's displayed identity and network settings.
 
-**Finding:** The Local Server page provided access to the server's identity and network information. DHCP was enabled, and the server displayed an IPv4 address of 192.168.1.145.
-
-**Purpose:** Understand where to locate core server configuration details and recognize the network information used when diagnosing connectivity and domain-related issues.
-
-## 4. Phase 1 Outcome
-
-The browser-based Windows Server environment was accessed, Server Manager was explored, and the server's displayed identity and network configuration were documented.
-
-**Phase 1 Status: COMPLETED**
+**Phase 1: COMPLETED**
 
 ---
 
-# Phase 2: Windows Server Installation & Active Directory Configuration
+# Phase 2: Windows Server & Active Directory Configuration
 
-## 1. Phase Overview
+**Objective:** Install the AD DS role, configure a new forest, promote the simulated server to a domain controller, and verify access to Active Directory management tools.
 
-The second phase focused on installing the Active Directory Domain Services role, creating a new forest, promoting the simulated server to a domain controller, and verifying access to the Active Directory management console.
+### Activities
+1. Used Server Manager's Add Roles and Features Wizard to install Active Directory Domain Services.
+2. Configured a new forest with the root domain `abcsolutions.local`.
+3. Reviewed domain controller options, including DNS Server and Global Catalog.
+4. Ran prerequisite checks and reviewed the DNS delegation warning in the context of creating a new forest without an existing parent DNS zone.
+5. Completed the simulated domain controller promotion and restart.
+6. Opened Active Directory Users and Computers and verified that the domain appeared in the console.
 
-**Objective:** Configure a simulated Active Directory domain for the fictional ABC Solutions environment.
+### Evidence
 
-## 2. Install the Active Directory Domain Services Role
-
-**Tool:** Server Manager → Manage → Add Roles and Features
-
-**Procedure:**
-1. Opened the Add Roles and Features Wizard.
-2. Selected role-based or feature-based installation.
-3. Selected the local server from the server pool.
-4. Selected Active Directory Domain Services under Server Roles.
-5. Accepted the required features when prompted.
-6. Reviewed the selections and started installation.
-7. Confirmed that the role installation completed.
-
-**Screenshot — Active Directory Domain Services Role Installed**
-
-![AD DS Role Installed](screenshots/IMG_1792.jpeg)
-
-**Finding:** The simulator displayed the Active Directory Domain Services role installation as completed.
-
-**Purpose:** Install the directory service role required to configure the server as a domain controller.
-
-## 3. Configure the New Active Directory Forest
-
-**Tool:** Server Manager → Promote this server to a domain controller
-
-**Procedure:**
-1. Selected the option to add a new forest.
-2. Entered `abcsolutions.local` as the root domain name.
-3. Reviewed the domain controller options.
-4. Kept DNS Server and Global Catalog selected; left RODC unselected.
-5. Set a lab-only Directory Services Restore Mode (DSRM) password.
-6. Reviewed the automatically generated NetBIOS name, `ABCSOLUTIONS`.
-7. Kept the default database, log, and SYSVOL paths.
-8. Reviewed the configuration and ran prerequisite checks.
-
-**Screenshot — Active Directory Prerequisite Checks**
+![AD DS Role Installation](screenshots/IMG_1792.jpeg)
 
 ![AD DS Prerequisite Checks](screenshots/IMG_1793.jpeg)
 
-**Finding:** The prerequisite checks passed, allowing the domain controller configuration process to continue. A DNS delegation warning appeared because the new domain was being created without an existing parent DNS zone; this was reviewed in the context of creating a new forest.
-
-**Purpose:** Configure the domain identity and required domain controller settings before promotion.
-
-## 4. Promote the Server to a Domain Controller
-
-**Tool:** Active Directory Domain Services Configuration Wizard
-
-**Procedure:**
-1. Reviewed the new forest configuration for `abcsolutions.local`.
-2. Confirmed the domain and NetBIOS names.
-3. Started the domain controller promotion process.
-4. Allowed the simulator to complete the configuration and restart.
-5. Signed back in and returned to Server Manager.
-6. Reviewed the Local Server domain information.
-
-**Screenshot — Domain Controller Verification**
-
 ![Domain Controller Verification](screenshots/IMG_1794.jpeg)
-
-**Finding:** After the simulated promotion and restart, the server displayed the ABC Solutions domain, `abcsolutions.local`.
-
-**Purpose:** Understand the process of promoting a Windows Server to a domain controller and verify the resulting domain configuration in the simulated environment.
-
-## 5. Access Active Directory Users and Computers
-
-**Tool:** Server Manager → Tools → Active Directory Users and Computers
-
-**Procedure:**
-1. Opened the Tools menu in Server Manager.
-2. Selected Active Directory Users and Computers.
-3. Reviewed the directory management console.
-4. Located the `abcsolutions.local` domain in the navigation tree.
-
-**Screenshot — Active Directory Users and Computers Access**
 
 ![Active Directory Users and Computers](screenshots/IMG_1795.jpeg)
 
-**Finding:** The Active Directory Users and Computers console opened, and the ABC Solutions domain was available in the console navigation tree.
-
-**Purpose:** Verify access to the management console used to work with domain users, computers, groups, and organizational units.
-
-## 6. Verify the Active Directory Domain
-
-**Tool:** Active Directory Users and Computers
-
-**Procedure:**
-1. Expanded the `abcsolutions.local` domain in the console.
-2. Reviewed the domain overview and available directory containers.
-3. Confirmed that the domain was visible within the management console.
-
-**Screenshot — Active Directory Domain Overview**
-
 ![Active Directory Domain Overview](screenshots/IMG_1796.jpeg)
 
-**Finding:** The `abcsolutions.local` domain was visible in Active Directory Users and Computers, confirming access to the simulated domain management environment.
+### Outcome
 
-**Purpose:** Establish a verified starting point for the next phase, which will focus on organizational units, users, and security groups.
+The AD DS role installation and simulated domain controller promotion workflow completed. The `abcsolutions.local` domain was visible in Active Directory Users and Computers.
 
-## 7. Phase 2 Outcome
-
-The Active Directory Domain Services role was installed in the simulator, a new forest named `abcsolutions.local` was configured, and the server completed the simulated domain controller promotion workflow. Active Directory Users and Computers was opened, and the domain was visible in the console.
-
-**Phase 2 Status: COMPLETED**
-
-**Important limitation:** These results were produced in WinLab's simulated environment. They demonstrate familiarity with the workflow and interface but do not establish that a production Windows Server or live domain controller was deployed.
+**Phase 2: COMPLETED**
 
 ---
 
-## 4. Consolidated Project Status
+# Phase 3: User, Group & Policy Management
+
+**Objective:** Organize directory objects with Organizational Units (OUs), create fictional employee accounts, configure departmental security groups, and explore centralized security policy settings.
+
+### 1. Create Organizational Units
+
+Created three departmental OUs under `abcsolutions.local`:
+
+- HR
+- IT
+- Finance
+
+![Departmental Organizational Units](screenshots/IMG_1799.jpeg)
+
+### 2. Create Employee Accounts
+
+Created three fictional employee accounts and placed each in the corresponding OU:
+
+| Department | Employee | Username | Organizational Unit |
+|---|---|---|---|
+| HR | Sarah Johnson | `sjohnson` | HR |
+| IT | Michael Brown | `mbrown` | IT |
+| Finance | Taylor Williams | `twilliams` | Finance |
+
+The account setup used the password-change-at-next-logon option. Passwords are not included in this portfolio.
+
+![Employee Accounts](screenshots/IMG_1800.jpeg)
+
+### 3. Create Security Groups and Assign Membership
+
+Created three Global Security Groups and added the matching employee account to each:
+
+| Security group | Member |
+|---|---|
+| `HR_Users` | Sarah Johnson (`sjohnson`) |
+| `IT_Users` | Michael Brown (`mbrown`) |
+| `Finance_Users` | Taylor Williams (`twilliams`) |
+
+![Departmental Security Group Membership](screenshots/IMG_1801.jpeg)
+
+### 4. Explore Group Policy Management
+
+Opened Group Policy Management and reviewed the Default Domain Policy, including:
+
+- Password Policy settings, such as minimum password length
+- Account Lockout Policy settings, including threshold and lockout duration
+- Security Options, including interactive logon, User Account Control, and network security
+
+The settings were inspected; no policy values were changed.
+
+![Default Domain Policy Review](screenshots/IMG_1802.jpeg)
+
+### Outcome
+
+Created and organized three fictional employee accounts, established matching departmental Global Security Groups, verified the intended group membership, and explored the Default Domain Policy.
+
+**Phase 3: COMPLETED**
+
+---
+
+# Phase 4: Client Connection, Permissions & Troubleshooting
+
+**Objective:** Practice server-side network and Active Directory verification, investigate DNS behavior, and identify limitations affecting client-domain testing.
+
+## 1. Network Connectivity and Configuration Checks
+
+Used PowerShell and Windows network settings to inspect the simulated server's network configuration.
+
+| Check | Result |
+|---|---|
+| `ping 192.168.1.145` | Four replies received; 0% packet loss |
+| `ipconfig /all` | Displayed IPv4 address, subnet mask, gateway, and DNS configuration |
+| `Get-DnsClientServerAddress` | Reported DNS server address `127.0.0.1` for Ethernet |
+| `nslookup abcsolutions.local` | Resolved the domain name to `192.168.1.145` |
+
+**DNS observation:** The DNS server shown by `Get-DnsClientServerAddress` and the `nslookup` output was `127.0.0.1`, while the earlier `ipconfig /all` output displayed `192.168.1.1` in its DNS server listing. This difference was recorded rather than assuming the outputs were identical.
+
+## 2. Investigate Active Directory DNS Service Records
+
+Attempted to query the domain controller LDAP service-location (SRV) record:
+
+```powershell
+nslookup -type=SRV _ldap._tcp.dc._msdcs.abcsolutions.local 127.0.0.1
+```
+
+The query timed out in the simulator. A basic lookup of `abcsolutions.local` had succeeded, so the results show that basic name resolution worked while this SRV lookup did not complete successfully in the simulated environment.
+
+The `nltest /dsgetdc:abcsolutions.local` command was also attempted but was not recognized by the simulator.
+
+## 3. Verify the Active Directory Domain with PowerShell
+
+Used:
+
+```powershell
+Get-ADDomain
+```
+
+The command returned domain information confirming:
+
+- DNS root and forest: `abcsolutions.local`
+- NetBIOS name: `ABCSOLUTIONS`
+- Domain mode: `Windows2025Domain`
+- Distinguished name: `DC=abcsolutions,DC=local`
+- Domain controller infrastructure roles associated with `WIN-X4KE7BP16IO.abcsolutions.local`
+
+![PowerShell Active Directory Domain Verification](screenshots/IMG_1810.jpeg)
+
+## 4. Verify Employee Accounts
+
+Used:
+
+```powershell
+Get-ADUser -Filter * -SearchBase "DC=abcsolutions,DC=local" | Select-Object Name,SamAccountName
+```
+
+The results included the three created employee accounts:
+
+- Sarah Johnson — `sjohnson`
+- Michael Brown — `mbrown`
+- Taylor Williams — `twilliams`
+
+The standard Administrator, Guest, and krbtgt accounts were also returned.
+
+## 5. Verify Departmental Group Membership
+
+Used `Get-ADGroupMember` to inspect each departmental security group. The results confirmed:
+
+| Command | Verified member |
+|---|---|
+| `Get-ADGroupMember HR_Users` | Sarah Johnson (`sjohnson`) |
+| `Get-ADGroupMember IT_Users` | Michael Brown (`mbrown`) |
+| `Get-ADGroupMember Finance_Users` | Taylor Williams (`twilliams`) |
+
+![PowerShell Departmental Group Membership Verification](screenshots/IMG_1812.jpeg)
+
+## 6. Client-Connection and Permission Testing Limitation
+
+The available WinLab environment provided a simulated Windows Server desktop but no separate Windows client workstation. As a result, an actual workstation domain join, domain-user client sign-in, and client-side resource permission test could not be demonstrated.
+
+These steps are documented as unavailable in the current simulator rather than reported as completed. The server-side domain, user, group, and network checks above were completed.
+
+### Phase 4 Outcome
+
+Practiced basic connectivity testing, DNS lookup, network configuration review, PowerShell-based domain verification, user enumeration, and security group membership checks. Also identified a DNS SRV query timeout and documented the lack of a separate client workstation.
+
+**Phase 4: SERVER-SIDE PRACTICAL CHECKS COMPLETED; CLIENT-SIDE TESTING LIMITED BY SIMULATOR**
+
+---
+
+## Consolidated Project Status
 
 | Phase | Description | Status |
 |---|---|---|
 | Phase 1 | Lab Environment Setup | Completed |
-| Phase 2 | Windows Server Installation & Active Directory Configuration | Completed |
-| Phase 3 | User, Group & Policy Management | Planned |
-| Phase 4 | Client Connection, Permissions & Troubleshooting | Planned |
+| Phase 2 | Windows Server & Active Directory Configuration | Completed |
+| Phase 3 | User, Group & Policy Management | Completed |
+| Phase 4 | Client Connection, Permissions & Troubleshooting | Server-side checks completed; client testing unavailable in simulator |
 
-## 5. Key Concepts Practiced
+## Skills and Concepts Practiced
 
-- **Windows Server:** A server operating system designed to provide network services and centrally managed resources.
-- **Server Manager:** The administrative interface used to manage server roles, features, and configuration.
-- **Active Directory (AD):** Microsoft's directory service for organizing and managing network identities and resources.
-- **Active Directory Domain Services (AD DS):** The Windows Server role that provides domain-based directory services.
-- **Domain:** A logical environment for centrally managing users, computers, and other resources.
-- **Domain Controller:** A server that hosts AD DS and participates in authenticating and managing domain resources.
-- **Forest:** The top-level Active Directory structure that contains one or more domains.
-- **DNS:** The naming service used to resolve names to network addresses and support domain operations.
-- **NetBIOS name:** A shorter legacy-compatible name associated with the domain.
-- **Active Directory Users and Computers:** An administrative console for managing directory objects such as users, groups, and computers.
+- Windows Server navigation and Server Manager
+- Active Directory Domain Services and domain concepts
+- Forest and domain configuration workflow
+- Organizational Units and user account administration
+- Global Security Groups and group membership
+- Group Policy Management and security policy review
+- PowerShell Active Directory cmdlets: `Get-ADDomain`, `Get-ADUser`, and `Get-ADGroupMember`
+- Network verification with `ping`, `ipconfig`, and `nslookup`
+- DNS client configuration inspection
+- Troubleshooting and documenting unexpected results
+- Distinguishing simulated practice from production experience
 
-## 6. What I Learned
+## Conclusion
 
-Through the first two phases, I practiced navigating a Windows Server environment, reviewing server and network configuration, identifying server roles, installing AD DS, configuring a new forest, understanding domain controller promotion, recognizing the relationship between Active Directory and DNS, and accessing the directory management console.
+This project provided structured practice with Windows Server and Active Directory administration in a browser-based simulator. The work progressed from exploring the server environment and configuring a simulated domain to organizing employee identities, creating security groups, reviewing Group Policy, and performing server-side network and directory verification.
 
-I also practiced distinguishing between an observation, a completed simulated configuration step, and a production deployment.
+The project also reinforced an important troubleshooting habit: record the actual result, investigate discrepancies, and clearly distinguish successful checks from timeouts or platform limitations.
 
-## 7. Next Steps
-
-**Phase 3 — User, Group & Policy Management**
-- Create organizational units for HR, IT, and Finance.
-- Create fictional department user accounts.
-- Practice enabling, disabling, and resetting accounts.
-- Create security groups and assign group memberships.
-- Explore Group Policy Management and configure a basic policy.
-
-**Phase 4 — Client Connection, Permissions & Troubleshooting**
-- Connect a client environment to the domain if supported by the lab platform.
-- Practice domain sign-in and computer verification.
-- Explore resource permissions and group-based access.
-- Troubleshoot common domain, DNS, sign-in, and policy issues.
-- Document findings and outcomes.
-
-## 8. Conclusion
-
-The first two phases established the foundation for a simulated Windows Server and Active Directory environment. The server interface and network configuration were reviewed, the AD DS role was installed, a new forest was configured, and the domain was verified through Active Directory Users and Computers.
-
-The remaining phases will build on this foundation by practicing identity management, security groups, policy configuration, client connectivity, and troubleshooting.
-
-**Project 02 is in progress:** Phases 1 and 2 completed. Phases 3 and 4 remain planned.
+**Project 02: All four phases have been worked through. Client-side domain joining and sign-in remain untested because the simulator does not provide a separate client workstation.**
