@@ -28,11 +28,13 @@ This folder contains visual evidence for the Windows Server and Active Directory
 | `IMG_1801.jpeg` | Departmental Security Groups | Global Security Groups created and employee memberships assigned. |
 | `IMG_1802.jpeg` | Default Domain Policy Review | Password, account lockout, and security options inspected in Group Policy Management. |
 
-## Phase 4 — Client Connection, Permissions & Troubleshooting
+## Phase 4 — Client Connection, Permissions & Troubleshooting (Partially Completed)
 
 | File | Screenshot | Description |
 |---|---|---|
 | `IMG_1810.jpeg` | Active Directory Domain Verification | PowerShell `Get-ADDomain` output confirming domain and forest information. |
 | `IMG_1812.jpeg` | Departmental Group Membership Verification | PowerShell `Get-ADGroupMember` results confirming the correct HR, IT, and Finance group memberships. |
 
-**Evidence note:** WinLab is a browser-based simulator. These screenshots document simulated configuration and testing, not production administration. A separate Windows client workstation was not available for domain-join or client sign-in testing.
+**Phase 4 status:** Server-side connectivity and Active Directory verification are documented by the screenshots above. Client-side domain joining, domain-account sign-in, and client-side resource-permission testing were not completed because WinLab did not provide a separate Windows client workstation.
+
+**Evidence note:** WinLab is a browser-based simulator. These screenshots document simulated configuration and testing, not production administration.
