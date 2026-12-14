@@ -1,8 +1,10 @@
-# Project 01: Help Desk Troubleshooting — Windows 11 Performance Investigation
+# Project 01: Help Desk Ticketing & Troubleshooting
 
 ## 1. Project Overview
 
-This project demonstrates a foundational IT support troubleshooting workflow using a simulated help desk ticket.
+This project combines an initial Windows 11 performance investigation with a simulated Jira Service Management ticketing workflow. Both phases are documented below.
+
+**Overall project status: COMPLETE — 2 of 2 phases documented.**
 
 The objective was to investigate a reported computer performance issue, examine Windows system resources, collect relevant information, document findings, and determine appropriate next steps.
 
@@ -327,7 +329,7 @@ Although the investigation did not produce a confirmed resolution, it establishe
 
 A successful IT support investigation does not require guessing at a solution. It requires gathering accurate information, analyzing the evidence, documenting findings, and knowing when to continue troubleshooting or escalate an issue.
 
-**Project 01 completed:** Initial investigation and documentation.
+**Phase 1 completed:** Initial investigation and documentation. The overall Lab 01 project includes the separate Phase 2 Jira ticketing exercise below.
 
 
 
