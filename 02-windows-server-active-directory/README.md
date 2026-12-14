@@ -11,7 +11,7 @@ This project documents hands-on practice with Windows Server administration and 
 - **Domain:** `abcsolutions.local`
 - **NetBIOS name:** `ABCSOLUTIONS`
 - **Practice environment:** [WinLab](https://flametossed.github.io/WinLab/)
-- **Project status:** Phases 1–3 completed; Phase 4 practical work completed with a documented simulator limitation; final documentation review in progress.
+- **Project status:** Four phases documented. Phases 1–3 completed; Phase 4 server-side verification completed, with client-side testing unavailable in the simulator.
 
 **Objective:** Build foundational skills in Windows Server navigation, domain configuration, identity administration, security groups, Group Policy, network verification, and troubleshooting.
 
@@ -151,7 +151,9 @@ Created and organized three fictional employee accounts, established matching de
 
 # Phase 4: Client Connection, Permissions & Troubleshooting
 
-**Objective:** Practice server-side network and Active Directory verification, investigate DNS behavior, and identify limitations affecting client-domain testing.
+**Status:** Partially completed within WinLab. Server-side network checks and Active Directory verification were completed. Client-side domain joining, domain-account sign-in, and client-side resource-permission testing could not be performed because the simulator did not provide a separate Windows client workstation.
+
+**Objective:** Practice the server-side checks available in the simulator, verify Active Directory information with PowerShell, investigate connectivity and DNS behavior, and document the client-side testing limitation.
 
 ## 1. Network Connectivity and Configuration Checks
 
@@ -234,7 +236,7 @@ These steps are documented as unavailable in the current simulator rather than r
 
 Practiced basic connectivity testing, DNS lookup, network configuration review, PowerShell-based domain verification, user enumeration, and security group membership checks. Also identified a DNS SRV query timeout and documented the lack of a separate client workstation.
 
-**Phase 4: SERVER-SIDE PRACTICAL CHECKS COMPLETED; CLIENT-SIDE TESTING LIMITED BY SIMULATOR**
+**Phase 4: PARTIALLY COMPLETED — SERVER-SIDE CHECKS VERIFIED; CLIENT-SIDE TESTING UNAVAILABLE IN WINLAB**
 
 ---
 
@@ -267,4 +269,4 @@ This project provided structured practice with Windows Server and Active Directo
 
 The project also reinforced an important troubleshooting habit: record the actual result, investigate discrepancies, and clearly distinguish successful checks from timeouts or platform limitations.
 
-**Project 02: All four phases have been worked through. Client-side domain joining and sign-in remain untested because the simulator does not provide a separate client workstation.**
+**Project 02 status: Four phases documented. Phases 1–3 are complete; Phase 4 is partially complete, with server-side checks documented and client-side domain joining, sign-in, and resource-permission testing unavailable because WinLab does not provide a separate Windows client workstation.**
