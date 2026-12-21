@@ -10,7 +10,7 @@ The goal is to show how I used familiar physical objects to make computer hardwa
 - **Project type:** Hands-on visual learning and technical documentation
 - **Course alignment:** CompTIA A+ Core 1 (220-1201)
 - **Main analogy:** Three Monopoly boards represent three motherboard form factors
-- **Project status:** Initial motherboard form-factor guide created; photo evidence upload and physical build documentation are next.
+- **Project status:** Initial motherboard form-factor guide and four reference photographs uploaded; physical build documentation is next.
 
 > **Learning-project clarification:** The Monopoly boards are a visual analogy for relative size. They are not actual motherboards and do not represent real motherboard layouts, mounting holes, or electrical components. The measurements in this project refer to the actual motherboard standards.
 
@@ -36,19 +36,19 @@ The three Monopoly boards are assigned as follows:
 
 **Original Monopoly board — ATX analogy**
 
-![Original Monopoly board, front side](images/original-monopoly-front.jpg)
+![Original Monopoly board, front side](images/IMG_2063.jpeg)
 
 **Cheaters / Jail Edition — Micro-ATX analogy**
 
-![Monopoly Cheaters Edition board, front side](images/cheaters-jail-monopoly-front.jpg)
+![Monopoly Cheaters Edition board, front side](images/IMG_2064.jpeg)
 
 **The Legend of Zelda Monopoly — Mini-ITX analogy**
 
-![Zelda Monopoly board, front side](images/zelda-monopoly-front.jpg)
+![Zelda Monopoly board, front side](images/IMG_2066.jpeg)
 
 **Desktop computer tower case**
 
-![Open desktop computer tower case](images/pc-case.jpg)
+![Open desktop computer tower case](images/IMG_2067.jpeg)
 
 ## 4. Understanding Motherboard Form Factors
 
@@ -78,7 +78,7 @@ Micro-ATX is smaller than standard ATX while still providing room for a useful s
 
 ### 4.3 Mini-ITX — Zelda Monopoly
 
-**Full name:** Mini Information Technology eXtended  
+**Name:** Mini-ITX  
 **Standard size:** 170 × 170 millimeters (6.7 × 6.7 inches)
 
 Mini-ITX is the smallest of these three form factors. It is designed for compact computer builds, where saving space is a priority. Mini-ITX boards commonly have fewer expansion options than larger boards.
@@ -182,4 +182,4 @@ For each new topic, the documentation will include the physical build photograph
 
 This project turns abstract hardware terminology into a physical and visual learning experience. Instead of only memorizing motherboard names and measurements, the learner can compare three familiar objects, explain the size differences, and connect those differences to real computer cases and upgrade options.
 
-**Project 05 status:** Initial motherboard form-factor content drafted. Continue with photo evidence upload, physical board setup, and additional hardware learning phases.
+**Project 05 status:** Initial motherboard form-factor content and four reference photographs are in the repository. Continue with physical board setup and additional hardware documentation.
