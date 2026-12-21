@@ -4,7 +4,7 @@
 
 This project uses three real Monopoly boards as a visual learning tool for understanding computer hardware. The first activity connects the relative size of each board to three motherboard form factors covered in CompTIA A+ Core 1.
 
-The goal is to make computer hardware understandable to someone with no computer background—including a young child—while also reinforcing the terminology, measurements, compatibility rules, and exam concepts needed for CompTIA A+.
+The goal is to show how I used familiar physical objects to make computer hardware concepts easier for me to understand, remember, and explain. The project documents my learning process and connects the Monopoly-board analogy to the actual hardware concepts covered in CompTIA A+.
 
 - **Role practiced:** CompTIA A+ learner / Entry-Level IT Support Technician
 - **Project type:** Hands-on visual learning and technical documentation
@@ -50,7 +50,7 @@ The three Monopoly boards are assigned as follows:
 
 ![Open desktop computer tower case](images/pc-case.jpg)
 
-## 4. Phase 1: Understand Motherboard Form Factors
+## 4. Understanding Motherboard Form Factors
 
 **Objective:** Learn what a motherboard form factor means and recognize the three sizes.
 
@@ -87,7 +87,7 @@ Mini-ITX is the smallest of these three form factors. It is designed for compact
 
 **Terminology note:** Mini-ITX is the established form-factor name. ITX originated as a motherboard form-factor family associated with VIA Technologies; it is not simply an acronym that should be expanded as ordinary words on every occasion.
 
-## 5. Phase 2: Compare the Actual Motherboard Sizes
+## 5. Comparing the Actual Motherboard Sizes
 
 The Monopoly boards make the relative-size idea memorable, but the motherboard dimensions are the technical facts to remember.
 
@@ -103,7 +103,7 @@ The Monopoly boards make the relative-size idea memorable, but the motherboard d
 - **Micro-ATX:** middle ground; balances size and expansion.
 - **Mini-ITX:** smallest board; compact build with fewer expansion options.
 
-## 6. Phase 3: Compare Features and Typical Uses
+## 6. Comparing Features and Typical Uses
 
 | Feature | ATX | Micro-ATX | Mini-ITX |
 |---|---|---|---|
@@ -116,7 +116,7 @@ The Monopoly boards make the relative-size idea memorable, but the motherboard d
 
 **Important:** Slot counts, features, and prices vary by motherboard model. These are typical examples, not guarantees. Always check the manufacturer's specifications before choosing parts.
 
-## 7. Phase 4: Understand the Computer Case
+## 7. Understanding the Computer Case
 
 A **computer case** is the enclosure that holds and protects internal computer components. The motherboard, power supply, storage drives, cooling fans, and other internal parts are installed inside the case.
 
@@ -152,15 +152,9 @@ This is a general compatibility guide. Some cases support multiple form factors,
 - Smaller boards may fit in larger compatible cases; larger boards do not fit in smaller cases.
 - Do not assume every board has the same number of memory or expansion slots. Verify the specific model.
 
-### Five-year-old explanation
+## 8. Simplified Explanation
 
-Imagine you have three different-sized game boards:
-
-- One is big and has lots of room.
-- One is medium-sized.
-- One is small and fits in a tighter space.
-
-A computer case is like the box that holds the computer's inside parts. You need a box big enough for the board you choose. The biggest board needs a big enough box; a little board can sometimes fit in a bigger box.
+The three boards help make motherboard sizes easier to picture. ATX is the largest, Micro-ATX is smaller, and Mini-ITX is the most compact. A computer case is the enclosure that holds the internal parts. Choosing a motherboard and case means making sure the board physically fits and that the case supports its form factor.
 
 ## 9. Evidence and Project Files
 
@@ -169,9 +163,9 @@ A computer case is like the box that holds the computer's inside parts. You need
 
 The photographs are stored separately so the README and HTML study guide can reuse the same original evidence.
 
-## 10. Next Steps
+## 10. Continuing the Project
 
-The project will expand as additional hardware concepts are studied. Planned topics include:
+As I continue studying and physically building out the boards, I will add photographs and explanations showing how I connected each new hardware concept to the computer. Planned topics include:
 
 1. Motherboard layout and component locations.
 2. Central Processing Unit (CPU) and its socket.
