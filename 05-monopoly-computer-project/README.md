@@ -4,7 +4,9 @@ A visual, beginner-friendly learning project connecting real computer hardware c
 
 ## First study guide
 - `motherboard-form-factors.html` — ATX, Micro-ATX, and Mini-ITX.
-- `images/` — the user's photographs of the three Monopoly boards and desktop computer case.
+- `images/` — the four personal photographs used by the page.
+
+The HTML and project structure are committed. The four optimized photographs are included in the companion ZIP package and still need to be added to this repository's `images/` folder using the exact filenames in that package.
 
 Open the HTML file in a browser and keep the images folder beside it so the relative image paths work.
 
