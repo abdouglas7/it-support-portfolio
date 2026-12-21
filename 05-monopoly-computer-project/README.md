@@ -10,7 +10,7 @@ The goal is to show how I used familiar physical objects to make computer hardwa
 - **Project type:** Hands-on visual learning and technical documentation
 - **Course alignment:** CompTIA A+ Core 1 (220-1201)
 - **Main analogy:** Three Monopoly boards represent three motherboard form factors
-- **Project status:** Initial motherboard form-factor guide and four reference photographs uploaded; physical build documentation is next.
+- **Project status:** Initial motherboard form-factor guide and four reference photographs uploaded; next step is documenting the physical board setup and connecting additional hardware concepts.
 
 > **Learning-project clarification:** The Monopoly boards are a visual analogy for relative size. They are not actual motherboards and do not represent real motherboard layouts, mounting holes, or electrical components. The measurements in this project refer to the actual motherboard standards.
 
@@ -65,6 +65,8 @@ A **form factor** is the standard physical size, shape, and layout of a componen
 
 ATX is the largest of the three boards in this comparison. Full-size ATX motherboards commonly provide more room for expansion cards, memory slots, and cooling arrangements.
 
+**Typical purpose:** A good choice when a desktop build needs more expansion slots, memory capacity, and room for additional components. Often used in gaming desktops and workstations.
+
 **Monopoly connection:** The original Monopoly board represents the largest option.
 
 ### 4.2 Micro-ATX — Cheaters / Jail Edition
@@ -74,6 +76,8 @@ ATX is the largest of the three boards in this comparison. Full-size ATX motherb
 
 Micro-ATX is smaller than standard ATX while still providing room for a useful set of expansion options. It is often used in budget, office, and general-purpose desktop computers.
 
+**Typical purpose:** A practical middle ground for general-purpose home and office desktops when a full-size ATX board is not necessary.
+
 **Monopoly connection:** The Cheaters / Jail Edition board represents the middle size.
 
 ### 4.3 Mini-ITX — Zelda Monopoly
@@ -82,6 +86,8 @@ Micro-ATX is smaller than standard ATX while still providing room for a useful s
 **Standard size:** 170 × 170 millimeters (6.7 × 6.7 inches)
 
 Mini-ITX is the smallest of these three form factors. It is designed for compact computer builds, where saving space is a priority. Mini-ITX boards commonly have fewer expansion options than larger boards.
+
+**Typical purpose:** A good choice when the goal is a compact desktop, such as a small living-room computer, and fewer expansion options are acceptable.
 
 **Monopoly connection:** The Zelda board represents the smallest size.
 
@@ -116,6 +122,8 @@ The Monopoly boards make the relative-size idea memorable, but the motherboard d
 
 **Important:** Slot counts, features, and prices vary by motherboard model. These are typical examples, not guarantees. Always check the manufacturer's specifications before choosing parts.
 
+The form factor alone does not determine a computer's power consumption. Power use depends mainly on the installed components and how the system is configured.
+
 ## 7. Understanding the Computer Case
 
 A **computer case** is the enclosure that holds and protects internal computer components. The motherboard, power supply, storage drives, cooling fans, and other internal parts are installed inside the case.
@@ -142,28 +150,31 @@ A smaller motherboard can often fit in a larger case if the case supports that f
 
 This is a general compatibility guide. Some cases support multiple form factors, while others have restrictions. Check the case specifications.
 
+**Power supply compatibility is a separate check.** Motherboard form factor helps determine whether the motherboard fits the case. The Power Supply Unit (PSU) must also match the case's supported PSU size and provide the required power connectors and wattage. A Mini-ITX build does not automatically require a smaller PSU; that depends on the case and the build.
+
 ## 8. CompTIA A+ Exam Notes
 
 - **Form factor** describes a component's physical size, shape, and layout.
 - Motherboard form factor affects case compatibility and available expansion space.
+- Check Power Supply Unit (PSU) size and compatibility separately; motherboard form factor does not determine PSU compatibility.
 - **ATX** is the largest of these three common desktop motherboard form factors.
 - **Micro-ATX** is smaller than ATX.
 - **Mini-ITX** is the smallest of these three.
 - Smaller boards may fit in larger compatible cases; larger boards do not fit in smaller cases.
 - Do not assume every board has the same number of memory or expansion slots. Verify the specific model.
 
-## 8. Simplified Explanation
+## 9. Simplified Explanation
 
 The three boards help make motherboard sizes easier to picture. ATX is the largest, Micro-ATX is smaller, and Mini-ITX is the most compact. A computer case is the enclosure that holds the internal parts. Choosing a motherboard and case means making sure the board physically fits and that the case supports its form factor.
 
-## 9. Evidence and Project Files
+## 10. Evidence and Project Files
 
 - [Motherboard Form Factors study guide](motherboard-form-factors.html)
 - [Project images](images/)
 
 The photographs are stored separately so the README and HTML study guide can reuse the same original evidence.
 
-## 10. Continuing the Project
+## 11. Continuing the Project
 
 As I continue studying and physically building out the boards, I will add photographs and explanations showing how I connected each new hardware concept to the computer. Planned topics include:
 
@@ -178,7 +189,7 @@ As I continue studying and physically building out the boards, I will add photog
 
 For each new topic, the documentation will include the physical build photograph, a plain-English explanation, the technical definition, the Monopoly analogy, and the relevant CompTIA A+ connection.
 
-## 11. Project Reflection
+## 12. Project Reflection
 
 This project turns abstract hardware terminology into a physical and visual learning experience. Instead of only memorizing motherboard names and measurements, the learner can compare three familiar objects, explain the size differences, and connect those differences to real computer cases and upgrade options.
 
